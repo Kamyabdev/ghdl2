@@ -1,4 +1,4 @@
-# ghdl — GitHub Download
+2# ghdl — GitHub Download
 
 Download anything into your repo just by writing a URL in a commit message.  
 Files are stored in a separate `downloads` branch, organised by timestamp.
